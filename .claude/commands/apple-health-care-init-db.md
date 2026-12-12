@@ -6,7 +6,7 @@
 
 **サブエージェントへの指示:**
 
-作業ディレクトリ: /Users/bash/dev/src/github.com/bash0C7/apple_healthcare_analyzer
+作業ディレクトリ: /Users/bash/dev/src/github.com/minishibakobo/apple_healthcare_analyzer
 
 **ステップ0: プロジェクトルートの特定**
 
