@@ -157,7 +157,7 @@ health.db の読み取りは chiebukuro-mcp（外部 MCP サーバー）経由�
 
 ```json
 "health": {
-  "path": "/Users/bash/dev/src/github.com/bash0C7/apple_healthcare_analyzer/db/health.db",
+  "path": "/Users/bash/dev/src/github.com/minishibakobo/apple_healthcare_analyzer/db/health.db",
   "description": "Apple HealthKit データ分析DB。日次サマリー・心拍・歩数・睡眠・body_battery を収録。"
 }
 ```
