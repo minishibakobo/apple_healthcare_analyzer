@@ -15,7 +15,7 @@ SQLite DB に蓄積し、MCP サーバー経由で Claude Code / Claude Desktop 
 
 ## 必要環境
 
-- Ruby 4.0.1+（`.ruby-version` 参照）
+- Ruby 4.1.0+（`.ruby-version` 参照）
 - Bundler
 
 ## セットアップ
